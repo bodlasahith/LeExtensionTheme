@@ -81,7 +81,7 @@
 
     "scrollbarSlider.background": "#fdb92744",
     "scrollbarSlider.hoverBackground": "#fdb92766",
-    "scrollbarSlider.activeBackground": "#fdb92788",
+    "scrollbarSlider.activeBackground": "#fdb92788"
   },
   "tokenColors": [
     {
