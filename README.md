@@ -1,21 +1,30 @@
 # LeExtensionTheme
 
-LeExtensionTheme is a collection of Visual Studio Code color themes inspired by the NBA teams LeBron James has played for during his career. Each theme is carefully color-coded to reflect the unique style and colors of these iconic teams.
+**Six VS Code color themes, dark and light, in the colors of the three teams LeBron James played for: Lakers, Cavaliers and Heat.**
 
-## Included Themes
+![Color preview of all six themes](images/preview.png)
 
-- **Cavaliers**: A theme based on the Cleveland Cavaliers' wine, gold, and navy colors.
-- **Heat**: A theme inspired by the Miami Heat's red, black, and yellow palette.
-- **Lakers**: A theme featuring the Los Angeles Lakers' purple and gold colors.
+<sub>Preview generated from the theme files' editor, activity-bar, status-bar and syntax colors. Not a VS Code screenshot.</sub>
 
-Each team has both a standard and a light variant, so you can choose the look that best fits your workspace.
+Part of the [LeExtension Bundle](https://github.com/bodlasahith/LeExtensionBundle), which also installs [LeExtension](https://github.com/bodlasahith/LeExtension), an 8-bit sprite buddy that reacts to your shortcuts.
 
-## How to Use
+## Themes
 
-1. Install the LeExtensionTheme extension from the VS Code Marketplace.
-2. Open the Command Palette (`Cmd+Shift+P` on macOS or `Ctrl+Shift+P` on Windows/Linux).
-3. Type `Color Theme` and select your preferred LeExtension NBA team theme.
+| Theme | Palette |
+| --- | --- |
+| **Lakers** / **Lakers Light** | purple and gold |
+| **Cavaliers** / **Cavaliers Light** | wine, gold and navy |
+| **Heat** / **Heat Light** | red, black and yellow |
 
-## About
+## Use it
 
-These themes celebrate LeBron James' legendary NBA journey and let you show your team spirit while coding!
+1. Install LeExtensionTheme (or the whole bundle) from the VS Code Marketplace.
+2. Open the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`), run **Preferences: Color Theme** (or press `Ctrl+K Ctrl+T`), and pick a team.
+
+## Develop
+
+Open this folder in VS Code and press `F5` to launch an Extension Development Host with the themes available. Theme files live in `themes/`.
+
+## License
+
+MIT

@@ -1,5 +1,5 @@
 {
-	"name": "Cavaliers",
+	"name": "Heat",
   "colors": {
 		"editor.background": "#000000",
 		"editor.foreground": "#ffffff",
@@ -81,7 +81,7 @@
 
 		"scrollbarSlider.background": "#f9a21433",
 		"scrollbarSlider.hoverBackground": "#f9a21455",
-		"scrollbarSlider.activeBackground": "#f9a21477",
+		"scrollbarSlider.activeBackground": "#f9a21477"
 	},
 	"tokenColors": [
 		{

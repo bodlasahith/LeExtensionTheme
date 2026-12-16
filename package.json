@@ -1,8 +1,29 @@
 {
   "name": "leextensiontheme",
   "displayName": "LeExtensionTheme",
-  "description": "",
-  "version": "0.0.1",
+  "description": "Six VS Code color themes (dark + light) in the colors of the Lakers, Cavaliers and Heat.",
+  "version": "0.0.2",
+  "publisher": "SahithBodla",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bodlasahith/LeExtensionTheme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bodlasahith/LeExtensionTheme/issues"
+  },
+  "keywords": [
+    "theme",
+    "color theme",
+    "basketball",
+    "purple",
+    "gold"
+  ],
+  "galleryBanner": {
+    "color": "#552583",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.100.0"
   },
