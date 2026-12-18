@@ -63,5 +63,8 @@
         "path": "./themes/Heat-light-color-theme.json"
       }
     ]
+  },
+  "scripts": {
+    "check": "node scripts/check-themes.js"
   }
 }
